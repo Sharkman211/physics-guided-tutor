@@ -1,0 +1,47 @@
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 本地环境与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+
+# 日志、临时文件与备份
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# 构建与打包产物
+dist/
+build/
+*.zip
+
+# Coze Drive 本地元数据
+.coze-drive/
+
+# 本地评测运行记录（含运行 ID、任务 ID 和本地路径）
+skill-evaluation/
+
+# 依赖目录（若以后增加脚本）
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
